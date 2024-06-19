@@ -32,7 +32,4 @@ This project serves as a foundation for sentiment analysis tasks on textual data
 - Python 3
 - Libraries: pandas, numpy, matplotlib, seaborn, scikit-learn, wordcloud
 
-## License
-This project is licensed under the [Your License Name] - see the [LICENSE.md](LICENSE.md) file for details.
-
 #Author_Shashank_Shekhar_Pandey
